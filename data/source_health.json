@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-11-27T16:01:44.207804+00:00",
+  "generated_at": "2026-11-28T14:57:54.573214+00:00",
   "source_results": [
     {
       "name": "Gazzetta Ufficiale — Serie Generale",
       "ok": true,
       "required": true,
-      "items": 23
+      "items": 17
     },
     {
       "name": "Gazzetta Ufficiale — Corte costituzionale",
