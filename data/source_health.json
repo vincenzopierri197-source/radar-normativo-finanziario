@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T14:57:22.211177+00:00",
+  "generated_at": "2026-11-30T18:12:25.385961+00:00",
   "source_results": [
     {
       "name": "Gazzetta Ufficiale — Serie Generale",
@@ -53,7 +53,7 @@
       "name": "Normattiva — Archivio novità",
       "ok": true,
       "required": false,
-      "items": 277
+      "items": 279
     }
   ]
 }
