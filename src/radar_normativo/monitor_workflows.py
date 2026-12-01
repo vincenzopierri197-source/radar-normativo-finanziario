@@ -85,7 +85,7 @@ def _request_json(url: str, token: str) -> dict:
 
 
 def _fetch_runs(repo: str, workflow: str, token: str) -> list[dict]:
-    query = urllib.parse.urlencode({"branch": "main", "per_page": 100})
+    query = urllib.parse.urlencode({"per_page": 100})
     url = f"https://api.github.com/repos/{repo}/actions/workflows/{workflow}/runs?{query}"
     payload = _request_json(url, token)
     runs = payload.get("workflow_runs")
