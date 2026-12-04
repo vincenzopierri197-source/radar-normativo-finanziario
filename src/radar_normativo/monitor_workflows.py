@@ -16,9 +16,9 @@ from datetime import datetime, timedelta
 from zoneinfo import ZoneInfo
 
 ROME = ZoneInfo("Europe/Rome")
-# I retry dei radar possono protrarsi nelle prime ore del giorno successivo.
-# Fino alle 05:59 il monitor verifica quindi il ciclo del giorno precedente.
-ROLLOVER_HOUR = 6
+# Il monitor gira alle 18:30/17:30 UTC, dopo l'invio delle 18:00 locali.
+# Prima delle 18:00 si verifica ancora il ciclo del giorno precedente.
+ROLLOVER_HOUR = 18
 
 WORKFLOWS = {
     "collect.yml": "Send normative daily Telegram briefing",
