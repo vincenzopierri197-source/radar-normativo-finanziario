@@ -46,9 +46,9 @@ def test_failure_skipped_run_manual_run_and_previous_day_do_not_count():
     runs = {
         "collect.yml": [
             {"id": 1, "event": "schedule", "conclusion": "failure", "created_at": "2026-11-03T16:30:00Z"},
-            {"id": 2, "event": "schedule", "conclusion": "success", "created_at": "2026-11-03T12:30:00Z"},
+            {"id": 2, "event": "schedule", "conclusion": "success", "created_at": "2026-11-03T16:30:00Z"},
             {"id": 3, "event": "workflow_dispatch", "conclusion": "success", "created_at": "2026-11-03T16:30:00Z"},
-            {"id": 4, "event": "schedule", "conclusion": "success", "created_at": "2026-11-02T13:30:00Z"},
+            {"id": 4, "event": "schedule", "conclusion": "success", "created_at": "2026-11-02T16:30:00Z"},
         ],
         "finance.yml": [],
     }
