@@ -86,12 +86,12 @@ def test_missing_previous_cycle_delivery_is_still_reported_before_noon():
         "collect.yml": [],
         "finance.yml": [{
             "id": 2, "event": "schedule", "conclusion": "success",
-            "created_at": "2026-11-24T17:20:00Z",
+            "created_at": "2026-11-24T10:20:00Z",
         }],
     }
 
     assert missing_reports(
-        runs, {2}, datetime(2026, 11, 25, 17, 49, tzinfo=ZoneInfo("Europe/Rome"))
+        runs, {2}, datetime(2026, 11, 25, 11, 49, tzinfo=ZoneInfo("Europe/Rome"))
     ) == ["collect.yml"]
 
 
