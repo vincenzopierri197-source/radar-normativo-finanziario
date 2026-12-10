@@ -2,7 +2,7 @@ name: Monitoraggio report giornalieri
 
 on:
   workflow_dispatch:
-  # Controllo orario; lo script verifica solo alle 18:30 Europe/Rome.
+  # Controllo orario; lo script verifica solo alle 12:30 Europe/Rome.
   schedule:
     - cron: "30 * * * *"
 

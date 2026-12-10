@@ -16,9 +16,9 @@ from datetime import datetime, timedelta
 from zoneinfo import ZoneInfo
 
 ROME = ZoneInfo("Europe/Rome")
-# Il monitor gira alle 18:30/17:30 UTC, dopo l'invio delle 18:00 locali.
-# Prima delle 18:00 si verifica ancora il ciclo del giorno precedente.
-ROLLOVER_HOUR = 18
+# Il monitor verifica alle 12:30 locali, dopo l'invio delle 12:00.
+# Prima delle 12:00 si verifica ancora il ciclo del giorno precedente.
+ROLLOVER_HOUR = 12
 
 WORKFLOWS = {
     "collect.yml": "Send normative daily Telegram briefing",
@@ -123,8 +123,8 @@ def main() -> int:
     try:
         now = datetime.now(ROME)
         # Il workflow è schedulato ogni ora per seguire automaticamente il fuso locale.
-        # La verifica effettiva avviene solo alle 18:30, dopo l'invio delle 18:00.
-        if now.hour != 18 or now.minute < 30:
+        # La verifica effettiva avviene solo alle 12:30, dopo l'invio delle 12:00.
+        if now.hour != 12 or now.minute < 30:
             print(f"Controllo non previsto in questa fascia ({now:%H:%M} Europe/Rome): nessuna verifica eseguita.")
             return 0
         runs = {workflow: _fetch_runs(repo, workflow, token) for workflow in WORKFLOWS}

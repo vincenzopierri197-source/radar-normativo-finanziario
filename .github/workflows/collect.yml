@@ -8,7 +8,7 @@ on:
       - "config/sources.json"
       - ".github/workflows/collect.yml"
   schedule:
-    # Controllo orario; il job opera solo alle 18:00 Europe/Rome.
+    # Controllo orario; il job opera solo alle 12:00 Europe/Rome.
     - cron: "0 * * * *"
 permissions:
   contents: write
@@ -43,11 +43,11 @@ jobs:
             echo "Radar normativo già eseguito oggi ($today)."
             exit 0
           fi
-          # Il filtro locale tutela le 18:00 da run manuali o cron duplicati.
+          # Il filtro locale tutela le 12:00 da run manuali o cron duplicati.
           local_hour="$(TZ=Europe/Rome date +%H)"
-          if (( 10#$local_hour != 18 )); then
+          if (( 10#$local_hour != 12 )); then
             echo "run=false" >> "$GITHUB_OUTPUT"
-            echo "Fuori dalla finestra delle 18:00 Europe/Rome (ora locale: $local_hour)."
+            echo "Fuori dalla finestra delle 12:00 Europe/Rome (ora locale: $local_hour)."
             exit 0
           fi
           echo "run=true" >> "$GITHUB_OUTPUT"
