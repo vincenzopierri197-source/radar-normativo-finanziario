@@ -58,30 +58,30 @@ def test_failure_skipped_run_manual_run_and_previous_day_do_not_count():
     ) == ["collect.yml", "finance.yml"]
 
 
-def test_rollover_uses_previous_rome_day_until_1759():
+def test_rollover_uses_previous_rome_day_until_1159():
     rome = ZoneInfo("Europe/Rome")
-    assert _report_day(datetime(2026, 11, 25, 17, 59, tzinfo=rome)) == "2026-11-24"
-    assert _report_day(datetime(2026, 11, 25, 18, 0, tzinfo=rome)) == "2026-11-25"
+    assert _report_day(datetime(2026, 11, 25, 11, 59, tzinfo=rome)) == "2026-11-24"
+    assert _report_day(datetime(2026, 11, 25, 12, 0, tzinfo=rome)) == "2026-11-25"
 
 
-def test_monitor_before_1800_accepts_previous_evening_scheduled_deliveries():
+def test_monitor_before_noon_accepts_previous_day_scheduled_deliveries():
     runs = {
         "collect.yml": [{
             "id": 1, "event": "schedule", "conclusion": "success",
-            "created_at": "2026-11-24T17:30:00Z",
+            "created_at": "2026-11-24T10:30:00Z",
         }],
         "finance.yml": [{
             "id": 2, "event": "schedule", "conclusion": "success",
-            "created_at": "2026-11-24T17:20:00Z",
+            "created_at": "2026-11-24T10:20:00Z",
         }],
     }
 
     assert missing_reports(
-        runs, {1, 2}, datetime(2026, 11, 25, 17, 49, tzinfo=ZoneInfo("Europe/Rome"))
+        runs, {1, 2}, datetime(2026, 11, 25, 11, 49, tzinfo=ZoneInfo("Europe/Rome"))
     ) == []
 
 
-def test_missing_previous_cycle_delivery_is_still_reported_before_eighteen():
+def test_missing_previous_cycle_delivery_is_still_reported_before_noon():
     runs = {
         "collect.yml": [],
         "finance.yml": [{
@@ -97,8 +97,8 @@ def test_missing_previous_cycle_delivery_is_still_reported_before_eighteen():
 
 def test_dst_transition_keeps_rome_local_cycle_boundary():
     rome = ZoneInfo("Europe/Rome")
-    assert _report_day(datetime(2026, 3, 30, 17, 15, tzinfo=rome)) == "2026-03-29"
-    assert _report_day(datetime(2026, 3, 30, 18, 0, tzinfo=rome)) == "2026-03-30"
+    assert _report_day(datetime(2026, 3, 30, 11, 15, tzinfo=rome)) == "2026-03-29"
+    assert _report_day(datetime(2026, 3, 30, 12, 0, tzinfo=rome)) == "2026-03-30"
 
 
 def test_report_monitor_requires_the_named_telegram_step_to_succeed():
