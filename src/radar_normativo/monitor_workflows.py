@@ -121,8 +121,13 @@ def main() -> int:
         return 2
 
     try:
-        runs = {workflow: _fetch_runs(repo, workflow, token) for workflow in WORKFLOWS}
         now = datetime.now(ROME)
+        # Il workflow è schedulato ogni ora per seguire automaticamente il fuso locale.
+        # La verifica effettiva avviene solo alle 18:30, dopo l'invio delle 18:00.
+        if now.hour != 18 or now.minute < 30:
+            print(f"Controllo non previsto in questa fascia ({now:%H:%M} Europe/Rome): nessuna verifica eseguita.")
+            return 0
+        runs = {workflow: _fetch_runs(repo, workflow, token) for workflow in WORKFLOWS}
         report_day = _report_day(now)
         successful_report_ids = set()
         for workflow, step_name in WORKFLOWS.items():
