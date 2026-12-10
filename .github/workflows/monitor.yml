@@ -2,11 +2,9 @@ name: Monitoraggio report giornalieri
 
 on:
   workflow_dispatch:
-  # I radar partono alle 18:00 Europe/Rome; il monitor controlla dopo un margine.
-  # UTC fisso con doppio slot segue l'ora legale italiana.
+  # Controllo orario; lo script verifica solo alle 18:30 Europe/Rome.
   schedule:
-    - cron: "30 17 * * *"
-    - cron: "30 16 * * *"
+    - cron: "30 * * * *"
 
 permissions:
   actions: read
