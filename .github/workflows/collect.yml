@@ -8,9 +8,8 @@ on:
       - "config/sources.json"
       - ".github/workflows/collect.yml"
   schedule:
-    # 18:00 Europe/Rome: 17:00 UTC in winter, 16:00 UTC in summer.
-    - cron: "0 17 * * *"
-    - cron: "0 16 * * *"
+    # Controllo orario; il job opera solo alle 18:00 Europe/Rome.
+    - cron: "0 * * * *"
 permissions:
   contents: write
 concurrency:
@@ -46,9 +45,9 @@ jobs:
           fi
           # Il filtro locale tutela le 18:00 da run manuali o cron duplicati.
           local_hour="$(TZ=Europe/Rome date +%H)"
-          if (( 10#$local_hour < 18 )); then
+          if (( 10#$local_hour != 18 )); then
             echo "run=false" >> "$GITHUB_OUTPUT"
-            echo "Run schedulato anticipato rispetto alle 18:00 Europe/Rome."
+            echo "Fuori dalla finestra delle 18:00 Europe/Rome (ora locale: $local_hour)."
             exit 0
           fi
           echo "run=true" >> "$GITHUB_OUTPUT"
