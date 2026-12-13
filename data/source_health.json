@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-10T13:38:19.749182+00:00",
+  "generated_at": "2026-12-13T18:09:20.709189+00:00",
   "source_results": [
     {
       "name": "Gazzetta Ufficiale — Serie Generale",
       "ok": true,
       "required": true,
-      "items": 28
+      "items": 12
     },
     {
       "name": "Gazzetta Ufficiale — Corte costituzionale",
@@ -33,9 +33,9 @@
     },
     {
       "name": "Senato — Disegni di legge presentati (Linked Open Data)",
-      "ok": true,
+      "ok": false,
       "required": false,
-      "items": 0
+      "error": "RuntimeError: HTTP 403 durante il download"
     },
     {
       "name": "Camera — Disegni di legge annunciati",
