@@ -2,9 +2,9 @@ name: Monitoraggio report giornalieri
 
 on:
   workflow_dispatch:
-  # Controllo orario; lo script verifica solo alle 12:30 Europe/Rome.
+  # Controllo a intervalli di 5 minuti nella finestra successiva al radar.
   schedule:
-    - cron: "30 * * * *"
+    - cron: "*/5 11-13 * * *"
 
 permissions:
   actions: read
