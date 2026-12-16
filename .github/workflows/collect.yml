@@ -8,8 +8,8 @@ on:
       - "config/sources.json"
       - ".github/workflows/collect.yml"
   schedule:
-    # Retry ogni 5 minuti nella finestra di mezzogiorno italiana: GitHub può avviare il cron in ritardo.
-    - cron: "*/5 11-12 * * *"
+    # Controllo ogni 15 minuti, tutto il giorno: il primo avvio utile invia il briefing.
+    - cron: "*/15 * * * *"
 permissions:
   contents: write
 concurrency:
@@ -43,14 +43,8 @@ jobs:
             echo "Radar normativo già eseguito oggi ($today)."
             exit 0
           fi
-          # Usa la prima esecuzione disponibile tra le 12:00 e le 13:00 locali.
-          # Il marker sopra rende innocui i retry successivi.
-          local_hour="$(TZ=Europe/Rome date +%H)"
-          if (( 10#$local_hour < 12 || 10#$local_hour >= 13 )); then
-            echo "run=false" >> "$GITHUB_OUTPUT"
-            echo "Fuori dalla finestra 12:00-13:00 Europe/Rome (ora locale: $local_hour)."
-            exit 0
-          fi
+          # Nessuna finestra oraria: il primo controllo del giorno esegue e invia.
+          # Il marker giornaliero impedisce invii duplicati nei controlli successivi.
           echo "run=true" >> "$GITHUB_OUTPUT"
 
       - name: Set up Python
