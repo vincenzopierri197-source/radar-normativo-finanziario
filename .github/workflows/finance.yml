@@ -3,8 +3,8 @@ name: Radar finanziario indipendente
 on:
   workflow_dispatch:
   schedule:
-    # Controllo orario per tutta la giornata; invia al primo avvio utile.
-    - cron: "0 * * * *"
+    # Controllo ogni 15 minuti per tutta la giornata; invia al primo avvio utile.
+    - cron: "*/15 * * * *"
 
 permissions:
   contents: write
