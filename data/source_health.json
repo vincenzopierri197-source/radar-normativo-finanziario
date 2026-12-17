@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-17T06:27:08.617785+00:00",
+  "generated_at": "2026-12-17T23:47:15.775685+00:00",
   "source_results": [
     {
       "name": "Gazzetta Ufficiale — Serie Generale",
       "ok": true,
       "required": true,
-      "items": 26
+      "items": 30
     },
     {
       "name": "Gazzetta Ufficiale — Corte costituzionale",
@@ -33,15 +33,15 @@
     },
     {
       "name": "Senato — Disegni di legge presentati (Linked Open Data)",
-      "ok": false,
+      "ok": true,
       "required": false,
-      "error": "RuntimeError: HTTP 403 durante il download"
+      "items": 0
     },
     {
       "name": "Camera — Disegni di legge annunciati",
-      "ok": false,
+      "ok": true,
       "required": false,
-      "error": "ValueError: RSS/Atom non valido: <unknown>:2:0: not well-formed (invalid token)"
+      "items": 5
     },
     {
       "name": "Governo italiano",
