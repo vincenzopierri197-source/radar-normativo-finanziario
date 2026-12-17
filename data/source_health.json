@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-16T15:05:12.444917+00:00",
+  "generated_at": "2026-12-17T06:27:08.617785+00:00",
   "source_results": [
     {
       "name": "Gazzetta Ufficiale — Serie Generale",
       "ok": true,
       "required": true,
-      "items": 27
+      "items": 26
     },
     {
       "name": "Gazzetta Ufficiale — Corte costituzionale",
       "ok": true,
       "required": true,
-      "items": 9
+      "items": 12
     },
     {
       "name": "EUR-Lex — Atti della Gazzetta ufficiale, serie L",
@@ -39,9 +39,9 @@
     },
     {
       "name": "Camera — Disegni di legge annunciati",
-      "ok": true,
+      "ok": false,
       "required": false,
-      "items": 5
+      "error": "ValueError: RSS/Atom non valido: <unknown>:2:0: not well-formed (invalid token)"
     },
     {
       "name": "Governo italiano",
