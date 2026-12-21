@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T01:20:13.416826+00:00",
+  "generated_at": "2026-12-21T00:24:25.351994+00:00",
   "source_results": [
     {
       "name": "Gazzetta Ufficiale — Serie Generale",
@@ -39,9 +39,9 @@
     },
     {
       "name": "Camera — Disegni di legge annunciati",
-      "ok": true,
+      "ok": false,
       "required": false,
-      "items": 5
+      "error": "ValueError: RSS/Atom non valido: <unknown>:2:0: not well-formed (invalid token)"
     },
     {
       "name": "Governo italiano",
