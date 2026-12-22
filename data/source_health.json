@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T00:24:25.351994+00:00",
+  "generated_at": "2026-12-22T03:32:56.641056+00:00",
   "source_results": [
     {
       "name": "Gazzetta Ufficiale — Serie Generale",
@@ -17,19 +17,19 @@
       "name": "EUR-Lex — Atti della Gazzetta ufficiale, serie L",
       "ok": true,
       "required": true,
-      "items": 100
+      "items": 0
     },
     {
       "name": "EUR-Lex — Legislazione Parlamento e Consiglio",
       "ok": true,
       "required": false,
-      "items": 100
+      "items": 0
     },
     {
       "name": "EUR-Lex — Proposte della Commissione",
       "ok": true,
       "required": false,
-      "items": 100
+      "items": 0
     },
     {
       "name": "Senato — Disegni di legge presentati (Linked Open Data)",
@@ -53,7 +53,7 @@
       "name": "Normattiva — Archivio novità",
       "ok": true,
       "required": false,
-      "items": 292
+      "items": 294
     }
   ]
 }
