@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T01:29:24.943422+00:00",
+  "generated_at": "2026-12-27T10:26:30.696127+00:00",
   "source_results": [
     {
       "name": "Gazzetta Ufficiale — Serie Generale",
@@ -15,21 +15,21 @@
     },
     {
       "name": "EUR-Lex — Atti della Gazzetta ufficiale, serie L",
-      "ok": true,
-      "required": true,
-      "items": 100
+      "ok": false,
+      "required": false,
+      "error": "ValueError: il server ha restituito una risposta vuota"
     },
     {
       "name": "EUR-Lex — Legislazione Parlamento e Consiglio",
-      "ok": true,
+      "ok": false,
       "required": false,
-      "items": 100
+      "error": "ValueError: il server ha restituito una risposta vuota"
     },
     {
       "name": "EUR-Lex — Proposte della Commissione",
-      "ok": true,
+      "ok": false,
       "required": false,
-      "items": 100
+      "error": "ValueError: il server ha restituito una risposta vuota"
     },
     {
       "name": "Senato — Disegni di legge presentati (Linked Open Data)",
