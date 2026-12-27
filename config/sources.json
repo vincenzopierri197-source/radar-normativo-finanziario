@@ -21,7 +21,7 @@
       "url": "https://eur-lex.europa.eu/EN/display-feed.rss?rssId=165",
       "language": "en",
       "category": "normativa_europea",
-      "required": true
+      "required": false
     },
     {
       "name": "EUR-Lex — Legislazione Parlamento e Consiglio",
