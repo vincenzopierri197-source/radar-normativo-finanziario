@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-29T02:05:35.628062+00:00",
+  "generated_at": "2026-12-30T03:16:46.959755+00:00",
   "source_results": [
     {
       "name": "Gazzetta Ufficiale — Serie Generale",
       "ok": true,
       "required": true,
-      "items": 26
+      "items": 35
     },
     {
       "name": "Gazzetta Ufficiale — Corte costituzionale",
@@ -39,9 +39,9 @@
     },
     {
       "name": "Camera — Disegni di legge annunciati",
-      "ok": false,
+      "ok": true,
       "required": false,
-      "error": "RuntimeError: HTTP 503 durante il download"
+      "items": 5
     },
     {
       "name": "Governo italiano",
@@ -53,7 +53,7 @@
       "name": "Normattiva — Archivio novità",
       "ok": true,
       "required": false,
-      "items": 296
+      "items": 299
     }
   ]
 }
