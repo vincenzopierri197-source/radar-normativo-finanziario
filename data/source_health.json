@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-30T03:16:46.959755+00:00",
+  "generated_at": "2026-12-30T23:56:01.732591+00:00",
   "source_results": [
     {
       "name": "Gazzetta Ufficiale — Serie Generale",
       "ok": true,
       "required": true,
-      "items": 35
+      "items": 32
     },
     {
       "name": "Gazzetta Ufficiale — Corte costituzionale",
       "ok": true,
       "required": true,
-      "items": 14
+      "items": 13
     },
     {
       "name": "EUR-Lex — Atti della Gazzetta ufficiale, serie L",
