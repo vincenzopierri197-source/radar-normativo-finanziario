@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-30T23:56:01.732591+00:00",
+  "generated_at": "2027-01-01T01:41:13.937310+00:00",
   "source_results": [
     {
       "name": "Gazzetta Ufficiale — Serie Generale",
       "ok": true,
       "required": true,
-      "items": 32
+      "items": 21
     },
     {
       "name": "Gazzetta Ufficiale — Corte costituzionale",
@@ -53,7 +53,7 @@
       "name": "Normattiva — Archivio novità",
       "ok": true,
       "required": false,
-      "items": 299
+      "items": 301
     }
   ]
 }
